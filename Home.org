@@ -1,0 +1,5 @@
+Welcome to the [[//shufang.org][shufang.org]] wiki!
+
+** For the Editor
+
+- [[https://github.com/shufangOrg/shufang.org/wiki/The-Post-Template][The Post Template]]
